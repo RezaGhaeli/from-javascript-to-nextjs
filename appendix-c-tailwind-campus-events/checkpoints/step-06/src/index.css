@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Step 4: the app's own design tokens */
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-brand-50: #eef6ff;
+  --color-brand-100: #d9eaff;
+  --color-brand-500: #2f7ef0;
+  --color-brand-600: #1f64d1;
+  --color-brand-700: #1b4fa6;
+  --color-sun-400: #f7b733;
+}

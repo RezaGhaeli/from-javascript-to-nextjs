@@ -1,0 +1,13 @@
+{
+  "name": "cafe-menu-api",
+  "version": "1.0.0",
+  "description": "CSIS 3380 Module 8 lab: a REST API for Alex's Cafe menu",
+  "main": "app.js",
+  "scripts": {
+    "start": "node --watch app.js",
+    "check": "node check.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

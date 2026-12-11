@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Document</title>
+    <script> // Fetch data about the latest SpaceX launch
+        // The old Space X API (api.spacexdata.com) has been shut down, so we use
+        // Launch Library 2 instead: also free, no API key, and CORS-friendly.
+        fetch('https://lldev.thespacedevs.com/2.2.0/launch/previous/?limit=1&lsp__name=SpaceX')
+            // Convert the data into JavaScript
+            .then((response) => response.json())
+            // Now we can use the data
+            .then((data) => {
+                console.log(data);
+                // This API answers with a list, so take the first (most recent) launch
+                const launch = data.results[0];
+                // Add some data and markup to the page
+                document.querySelector('#app').insertAdjacentHTML('beforeend',
+                    `<h2>${launch.name}</h2>
+        <p>${new Date(launch.net).toLocaleString()}</p>`);
+            })
+            // Log out any errors         
+            .catch((error) => console.error(error));     
+    </script>
+</head>
+
+<body>
+    <div id="app"></div>
+</body>
+
+</html>

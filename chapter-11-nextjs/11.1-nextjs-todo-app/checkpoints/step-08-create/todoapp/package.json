@@ -1,0 +1,23 @@
+{
+  "name": "todoapp",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "seed": "node --env-file=.env.local seed.mjs"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.9",
+    "mongoose": "^9.13.2",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "eslint": "^10",
+    "eslint-config-next": "16.5.0"
+  }
+}

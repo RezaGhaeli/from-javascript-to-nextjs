@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>useEffect examples</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="intro">
+      <p class="eyebrow">CSIS 3380 · Module 6 · React Hooks</p>
+      <h1>useEffect examples</h1>
+      <p>useEffect runs code after React has updated the page: timers, data loading, listeners. Open this page with Live Server, then work through the examples in order.</p>
+    </header>
+
+    <ul class="examples">
+      <li><a href="./01-timer.html"><strong>01 · A timer that cleans up</strong><span>An effect starts an interval when the Timer appears; its cleanup stops it when the Timer goes.</span></a></li>
+      <li><a href="./02-dependency-array.html"><strong>02 · When does an effect run?</strong><span>Three effects with three kinds of dependency array, logging to the Console.</span></a></li>
+      <li><a href="./03-fetch-user.html"><strong>03 · Fetching data when a value changes</strong><span>Load a user from an API whenever the user id changes, with loading and error states.</span></a></li>
+      <li><a href="./04-window-size.html"><strong>04 · Listening to the browser</strong><span>Add a resize listener in an effect, and remove it again in the cleanup.</span></a></li>
+      <li><a href="./exercise/starter/index.html"><strong>Exercise · Post of the day</strong>
+        <span>Your turn. A worked solution is in exercise/solution/.</span></a></li>
+    </ul>
+  </body>
+</html>

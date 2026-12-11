@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Document</title>
+
+    <style>
+        #spinner {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            width: 150px;
+            height: 150px;
+            z-index: 1000;
+        }
+    </style>
+
+    <script>
+
+        async function init() {
+            // Load a spinner animation   
+            loadSpinner();
+            // Get some data   
+            const response = await fetch('https://lldev.thespacedevs.com/2.2.0/launch/previous/?limit=1&lsp__name=SpaceX');
+            const data = await response.json();
+            // Show spinner for at least 1.5 seconds
+            await new Promise(resolve => setTimeout(resolve, 1500));
+            // Stop the loading animation   
+            removeSpinner();
+            // Load the data   
+            loadData(data);
+        }
+
+        document.addEventListener('DOMContentLoaded', init);
+
+        function loadData(data) {
+            // This API answers with a list, so take the first (most recent) launch
+            const launch = data.results[0];
+            const html = `<h2>${launch.name}</h2>
+            <p>${new Date(launch.net).toLocaleString()}</p>`;
+            document.querySelector(`#app`).insertAdjacentHTML(`beforeend`, html);
+        }
+
+        function loadSpinner() {
+            // Get the path to an animated SVG   
+            const spinner = `loader.svg`;
+            const img = `<img src="${spinner}" id="spinner" />`;
+
+            document.querySelector(`#app`).insertAdjacentHTML(`beforeend`, img);
+        }
+
+        function removeSpinner() {
+            const spinner = document.querySelector(`img#spinner`);
+            if (spinner) {
+                spinner.parentElement.removeChild(spinner);
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <div id="app"></div>
+</body>
+
+</html>

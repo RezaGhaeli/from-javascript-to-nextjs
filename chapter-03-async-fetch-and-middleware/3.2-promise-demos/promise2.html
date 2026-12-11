@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Promises Demo 2 - Promise Created Once</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-0evHe/X+R7YkIZDRvuzKMRqM+OrBnVFBL6DOitfPri4tjfHxaWutUpFmBp4vmVor"
+      crossorigin="anonymous"
+    />
+    <style>
+      body {
+        background: linear-gradient(135deg, #f4f7fb 0%, #e9eef8 100%);
+      }
+
+      .lab-shell {
+        max-width: 980px;
+      }
+
+      .demo-card {
+        border: 0;
+        box-shadow: 0 1rem 2.5rem rgba(24, 39, 75, 0.08);
+      }
+    </style>
+    <script src="js/PromisesDemo2.js"></script>
+  </head>
+  <body class="py-5">
+    <main class="container lab-shell">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-10">
+          <div class="mb-4">
+            <span class="badge text-bg-warning mb-3">Demo 2 of 3</span>
+            <h1 class="display-6 fw-semibold mb-3">
+              Promises Tutorial: Create the promise once
+            </h1>
+            <p class="lead mb-0">
+              This version introduces a promise, but it is created outside the
+              click handler. That means the promise runs when the page loads,
+              not every time the button is clicked.
+            </p>
+          </div>
+
+          <div class="card demo-card mb-4">
+            <div class="card-body p-4 p-md-5">
+              <h2 class="h4 mb-3">Step-by-step guide</h2>
+              <ol class="mb-0">
+                <li>Open <strong>promise2.html</strong> in the browser.</li>
+                <li>
+                  Click the <strong>here</strong> button several times.
+                </li>
+                <li>
+                  Notice that the alert shows the same result on each click,
+                  because the promise was already created when the page loaded,
+                  including the same random value from 1 to 100.
+                </li>
+                <li>
+                  Open <strong>js/PromisesDemo2.js</strong> and find the
+                  <strong>evenNumberPromise</strong> variable near the top of the
+                  file.
+                </li>
+                <li>
+                  Compare this behavior with Demo 1. The button click still
+                  happens, but the promise itself is not recreated on each click.
+                </li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-12 col-md-6">
+              <div class="card demo-card h-100">
+                <div class="card-body p-4">
+                  <h2 class="h5">What students should observe</h2>
+                  <p class="mb-0">
+                    The alert may say either <strong>Even Number!</strong> or
+                    <strong>Odd Number!</strong> with a random number between 1
+                    and 100, but the message stays the same after the first load
+                    because the promise has already settled.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="card demo-card h-100">
+                <div class="card-body p-4">
+                  <h2 class="h5">Why this matters</h2>
+                  <p class="mb-0">
+                    This is the key problem the next demo solves. If you want a
+                    fresh result every time the user clicks, the promise needs to
+                    be created inside the function that runs on each click.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card demo-card mt-4">
+            <div class="card-body p-4 p-md-5">
+              <h2 class="h4 mb-3">Try it now</h2>
+              <div class="alert alert-primary mb-3" id="alert"></div>
+              <p class="mb-0">
+                Click <button class="btn btn-warning btn-sm" onClick="printRandomNumber()">here</button>
+                and compare the result with Demo 1.
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-4">
+            <a href="index.html" class="btn btn-outline-secondary">Go Back Home</a>
+          </div>
+
+          <div class="alert alert-secondary mt-4 mb-0">
+            Next: open <strong>promise3.html</strong> to move the promise inside
+            the click function so the result updates every time.
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-pprn3073KE6tl6bjs2QrFaJGz5/SUsLqktiwsUTF55Jfv3qYSDhgCecCxMW52nD2"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

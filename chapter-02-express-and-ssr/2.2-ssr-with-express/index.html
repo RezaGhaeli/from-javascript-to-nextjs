@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SSR Multiplication</title>
+  <style>
+    body { font-family: sans-serif; max-width: 400px; margin: 50px auto; padding: 20px; line-height: 1.6; }
+    form { display: flex; flex-direction: column; gap: 10px; }
+    input, button { padding: 8px; font-size: 16px; }
+    button { background-color: #0070f3; color: white; border: none; cursor: pointer; }
+    .result-box { margin-top: 20px; padding: 10px; background-color: #f0f0f0; border-left: 5px solid #0070f3; }
+    .hidden { display: none; }
+    .result-box.show-result { display: block; }
+  </style>
+</head>
+<body>
+  <h1>SSR Multiplication</h1>
+  
+  <form action="/multiply" method="POST">
+    <label for="num1">First Number:</label>
+    <input type="number" id="num1" name="num1" value="{{num1}}" required step="any">
+    
+    <label for="num2">Second Number:</label>
+    <input type="number" id="num2" name="num2" value="{{num2}}" required step="any">
+    
+    <button type="submit">Multiply</button>
+  </form>
+
+  <!-- The server will remove the 'hidden' class if there is a result to display -->
+  <div class="result-box hidden {{showResult}}">
+    Result: {{num1}} x {{num2}} = <strong>{{result}}</strong>
+  </div>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Document</title>
+
+    <script> // Fetch data from the Space X API 
+        async function getData() {
+            console.log(`First`);
+            // Fetch data from the Space X API 
+
+            await fetch('https://lldev.thespacedevs.com/2.2.0/launch/previous/?limit=1&lsp__name=SpaceX')
+                // Convert the data into JavaScript 
+                .then((response) => response.json())
+                // Now we can use the data 
+                .then((data) => {
+                    console.log('second', data);
+                    // This API answers with a list, so take the first (most recent) launch
+                    const launch = data.results[0];
+                    // Add some data and markup to the page           
+                    document.querySelector('#app').insertAdjacentHTML('beforeend',
+                        `<h2>${launch.name}</h2>
+        <p>${new Date(launch.net).toLocaleString()}</p>`);
+                })
+                // Log out any errors         
+                .catch((error) => console.error(error));
+            console.log('third');
+        }
+        getData();
+    </script>
+</head>
+
+<body>
+    <div id="app"></div>
+</body>
+
+</html>

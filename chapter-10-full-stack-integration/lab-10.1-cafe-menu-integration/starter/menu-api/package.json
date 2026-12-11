@@ -1,0 +1,16 @@
+{
+  "name": "cafe-menu-api",
+  "version": "1.0.0",
+  "description": "CSIS 3380: Alex's Cafe menu API (Express + MongoDB + Mongoose), delivered by the back-end team",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --watch server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.0",
+    "express": "^5.1.0",
+    "mongoose": "^9.0.0"
+  }
+}

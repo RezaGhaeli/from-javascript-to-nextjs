@@ -1,0 +1,58 @@
+Image credits: Pet Adoption Board (Lab 5.2)
+==========================================
+
+All eight photos are dedicated to the public domain under CC0 1.0 (no rights reserved),
+as stated on each file's Wikimedia Commons page. They were downloaded on 11 December 2026,
+cropped to 4:3 and resized to 800 x 600. The pets' names and stories are invented.
+
+biscuit.jpg
+  Commons file: Staffordshire-bull-terrier-puppy-fawn-2166763.jpg
+  Author: Olga Fučíková
+  License: CC0 (CC0 1.0 Universal Public Domain Dedication)
+  Source page: https://commons.wikimedia.org/wiki/File:Staffordshire-bull-terrier-puppy-fawn-2166763.jpg
+  Originally published at: https://pixabay.com/photos/puppy-staffordshire-bull-terrier-dog-2166763/
+
+maple.jpg
+  Commons file: Dog resting on the grass.jpg
+  Author: Joselodos
+  License: CC0 (CC0 1.0 Universal Public Domain Dedication)
+  Source page: https://commons.wikimedia.org/wiki/File:Dog_resting_on_the_grass.jpg
+
+noodle.jpg
+  Commons file: Dog at Nørre Vorupør Strand.jpg
+  Author: W.carter
+  License: CC0 (CC0 1.0 Universal Public Domain Dedication)
+  Source page: https://commons.wikimedia.org/wiki/File:Dog_at_N%C3%B8rre_Vorup%C3%B8r_Strand.jpg
+
+kiko.jpg
+  Commons file: Picography-dog-yawning-1.jpg
+  Author: Picography
+  License: CC0 (CC0 1.0 Universal Public Domain Dedication)
+  Source page: https://commons.wikimedia.org/wiki/File:Picography-dog-yawning-1.jpg
+  Originally published at: https://picography.co/dog-yawning/
+
+luna.jpg
+  Commons file: Tabby cat with blue eyes-3336579.jpg
+  Author: AdinaVoicu
+  License: CC0 (CC0 1.0 Universal Public Domain Dedication)
+  Source page: https://commons.wikimedia.org/wiki/File:Tabby_cat_with_blue_eyes-3336579.jpg
+  Originally published at: https://pixabay.com/en/cat-blue-eyes-about-pet-3336579/
+
+pip.jpg
+  Commons file: A curious kitten (Pixabay).jpg
+  Author: Dimitri Houtteman
+  License: CC0 (CC0 1.0 Universal Public Domain Dedication)
+  Source page: https://commons.wikimedia.org/wiki/File:A_curious_kitten_(Pixabay).jpg
+  Originally published at: https://pixabay.com/photos/cat-flower-kitten-stone-pet-2536662/
+
+smoky.jpg
+  Commons file: White and gray silverpoint domestic cat lying down in basket.jpg
+  Author: Poryden
+  License: CC0 (CC0 1.0 Universal Public Domain Dedication)
+  Source page: https://commons.wikimedia.org/wiki/File:White_and_gray_silverpoint_domestic_cat_lying_down_in_basket.jpg
+
+nugget.jpg
+  Commons file: An orange American guinea pig.jpg
+  Author: Sk5555544
+  License: CC0 (CC0 1.0 Universal Public Domain Dedication)
+  Source page: https://commons.wikimedia.org/wiki/File:An_orange_American_guinea_pig.jpg

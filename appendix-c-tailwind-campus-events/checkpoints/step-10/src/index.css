@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* Step 9: dark mode follows a "dark" class on <html> */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Step 4: the app's own design tokens */
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-brand-50: #eef6ff;
+  --color-brand-100: #d9eaff;
+  --color-brand-500: #2f7ef0;
+  --color-brand-600: #1f64d1;
+  --color-brand-700: #1b4fa6;
+  --color-sun-400: #f7b733;
+}
+
+/* Step 10: reusable button styles built from utilities */
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition
+         focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500
+         disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+@utility btn-primary {
+  @apply btn bg-brand-600 text-white hover:bg-brand-700 active:scale-95;
+}

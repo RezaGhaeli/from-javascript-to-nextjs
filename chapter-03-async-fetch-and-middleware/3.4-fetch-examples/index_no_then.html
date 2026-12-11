@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Document</title>
+    <script>
+        async function loadLatestLaunch() {
+            try {
+                // Launch Library 2: free, no API key, and CORS-friendly
+                const response = await fetch('https://lldev.thespacedevs.com/2.2.0/launch/previous/?limit=1&lsp__name=SpaceX');
+                const data = await response.json();
+                console.log(data);
+                // This API answers with a list, so take the first (most recent) launch
+                const launch = data.results[0];
+                document.querySelector('#app').insertAdjacentHTML('beforeend',
+                    `<h2>${launch.name}</h2>
+        <p>${new Date(launch.net).toLocaleString()}</p>`);
+            } catch (error) {
+                console.error(error);
+            }
+        }
+
+        loadLatestLaunch();
+    </script>
+</head>
+
+<body>
+    <div id="app"></div>
+</body>
+
+</html>

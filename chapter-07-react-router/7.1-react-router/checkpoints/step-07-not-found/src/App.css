@@ -1,0 +1,197 @@
+/* Router Basics: styles for the whole tutorial. You do not need to edit this file. */
+
+:root {
+  --bg: #f4f6f9;
+  --card: #ffffff;
+  --text: #1f2733;
+  --muted: #5f6b7a;
+  --line: #dde2ea;
+  --brand: #1f6f4a;
+  --brand-dark: #165238;
+  --brand-light: #e3f2ea;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* Header and navigation */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 24px;
+  background: var(--brand);
+  color: #ffffff;
+}
+
+.brand {
+  margin-right: auto;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.site-header nav {
+  display: flex;
+  gap: 6px;
+}
+
+.site-header nav a {
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.site-header nav a:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* NavLink adds class="active" to the link of the current page */
+.site-header nav a.active {
+  background: #ffffff;
+  color: var(--brand);
+}
+
+/* Page area */
+.container {
+  max-width: 760px;
+  margin: 28px auto;
+  padding: 0 16px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 1.8rem;
+}
+
+.lead {
+  margin: 0 0 20px;
+  color: var(--muted);
+}
+
+.card {
+  margin-bottom: 14px;
+  padding: 18px 20px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.card h2 {
+  margin: 0 0 6px;
+  font-size: 1.15rem;
+}
+
+.card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+a {
+  color: var(--brand);
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* Buttons and forms */
+button {
+  padding: 8px 14px;
+  border: 1px solid var(--brand);
+  border-radius: 6px;
+  background: var(--brand);
+  color: #ffffff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--brand-dark);
+}
+
+button.secondary {
+  background: #ffffff;
+  color: var(--brand);
+}
+
+input,
+textarea {
+  width: 100%;
+  margin: 4px 0 12px;
+  padding: 8px 10px;
+  border: 1px solid #c5ccd8;
+  border-radius: 6px;
+  font: inherit;
+}
+
+label {
+  font-weight: 600;
+}
+
+/* Dashboard sub-navigation (nested routes) */
+.subnav {
+  display: flex;
+  gap: 6px;
+  margin: 12px 0 18px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+.subnav a {
+  padding: 5px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.subnav a.active {
+  background: var(--brand-light);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.stats .card {
+  text-align: center;
+}
+
+.stats strong {
+  display: block;
+  font-size: 1.8rem;
+  color: var(--brand);
+}
+
+/* The 404 page */
+.not-found {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.not-found h1 {
+  font-size: 3rem;
+  color: var(--brand);
+}
+
+.site-footer {
+  padding: 18px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-align: center;
+}
